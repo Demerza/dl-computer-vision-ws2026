@@ -1,0 +1,7 @@
+{
+  "lr_tiny": 0.001,
+  "temperature": 4,
+  "alpha": 0.5,
+  "lr_scratch": 0.0003,
+  "lr_small": 0.0003
+}

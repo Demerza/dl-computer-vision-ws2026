@@ -1,3 +1,24 @@
+# Deep Learning for Computer Vision: Vision Transformer auf GTSRB
+
+Kursprojekt im Modul „Deep Learning for Computer Vision“ (Prof. Dr.-Ing. Jan Rexilius, Hochschule Bielefeld, WS 2026/27). Autor: Alexej Demerza.
+
+| Station | Thema | Paper | Code und Ergebnisse |
+|---|---|---|---|
+| 1 „Adaptation“ | ViT-B/16 an GTSRB anpassen: Linear Probing, LoRA, vollständiges Fine-Tuning, ResNet-50 zum Vergleich | [Meilenstein1_Demerza.pdf](Meilenstein1_Demerza.pdf) | dieser Ordner, Beschreibung weiter unten |
+| 2 „Compression“ | Knowledge Distillation: das ViT-B/16 aus Station 1 als Teacher, ViT-Tiny/16 als Student | [Meilenstein2_Demerza.pdf](Meilenstein2_Demerza.pdf) | Ordner [station2/](station2/), Beschreibung in [station2/README.md](station2/README.md) |
+
+Station 2 benutzt die Bilder und den Teacher aus Station 1. Deshalb liegt Station 1 im Hauptordner und Station 2 im Unterordner `station2/`.
+
+## Station 2 in Kürze
+
+- Der ViT-Tiny/16 hat 15,5-mal weniger Parameter als der Teacher und erreicht 99,21 % Testgenauigkeit ohne und 99,30 % mit Distillation (Teacher: 99,49 %).
+- Mit nur 4 seiner 12 Blöcke (2,0 Mio. Parameter) sind es mit Distillation noch 99,08 %, mit 2 Blöcken 96,86 %.
+- Deutlich hilft die Distillation, wenn dem Student etwas fehlt: ohne Vortraining bringt sie 2,0 Prozentpunkte, und mit 10 % der Labels erreicht der Student 99,24 % statt 77,85 %, wenn der Teacher die übrigen Bilder beschriftet.
+
+Alle Ergebnisse, die Dateien und die Befehle zum Nachrechnen stehen in [station2/README.md](station2/README.md).
+
+---
+
 # ViT-Anpassung auf GTSRB: Linear Probing, LoRA und CNN
 
 Kursprojekt im Modul „Deep Learning for Computer Vision“ (Prof. Dr.-Ing. Jan Rexilius, Hochschule Bielefeld, WS 2026/27), Station 1 „Adaptation“. Autor: Alexej Demerza.

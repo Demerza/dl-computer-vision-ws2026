@@ -1,0 +1,9 @@
+{
+  "teacher": "../runs/vit_full_lr0.0003/best.pt",
+  "params": 85831723,
+  "val_acc": 0.9962962962962963,
+  "val_macro_f1": 0.9944803095440689,
+  "test_acc": 0.9948535233570863,
+  "test_macro_f1": 0.9926171845347623,
+  "station1_test_acc": 0.9948535233570863
+}

@@ -1,0 +1,65 @@
+{
+  "teacher": "../runs/vit_full_lr0.0003/best.pt",
+  "speed_limit_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "train_augmented": {
+    "images": 31360,
+    "errors": 2,
+    "temperatures": {
+      "1": {
+        "top_prob": 0.9999035810227744,
+        "second_share_of_rest": 0.3938247442373236,
+        "speed_rest_on_speed": 0.5034840785474333
+      },
+      "2": {
+        "top_prob": 0.9929625342138342,
+        "second_share_of_rest": 0.16336332979785434,
+        "speed_rest_on_speed": 0.3223851241599894
+      },
+      "4": {
+        "top_prob": 0.7253459001008892,
+        "second_share_of_rest": 0.07046049104745812,
+        "speed_rest_on_speed": 0.22663161224423597
+      },
+      "8": {
+        "top_prob": 0.21373991691922964,
+        "second_share_of_rest": 0.041941919821051214,
+        "speed_rest_on_speed": 0.19169925510265765
+      }
+    }
+  },
+  "train_plain": {
+    "images": 31379,
+    "errors": 0,
+    "temperatures": {
+      "1": {
+        "top_prob": 0.9999675704765116,
+        "second_share_of_rest": 0.38951878213613483,
+        "speed_rest_on_speed": 0.47922415117349715
+      },
+      "2": {
+        "top_prob": 0.9941198628385282,
+        "second_share_of_rest": 0.1613346519449169,
+        "speed_rest_on_speed": 0.31075835469393537
+      },
+      "4": {
+        "top_prob": 0.737653818297724,
+        "second_share_of_rest": 0.07005505738857279,
+        "speed_rest_on_speed": 0.2221756878903789
+      },
+      "8": {
+        "top_prob": 0.2191732993712634,
+        "second_share_of_rest": 0.041862953904589814,
+        "speed_rest_on_speed": 0.18975169355122745
+      }
+    }
+  }
+}

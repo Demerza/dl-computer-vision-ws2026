@@ -1,0 +1,86 @@
+[
+  {
+    "label": "ViT-B/16 (Teacher)",
+    "model": "vit_base_patch16_224",
+    "params": 85831723,
+    "size_mb": 327.4220390319824,
+    "gpu_images_per_second": 1558.0997118853984,
+    "gpu_peak_gb": 1.7917680740356445,
+    "cpu_ms_per_image": 105.68692684173584,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-S/16",
+    "model": "vit_small_patch16_224",
+    "params": 21682219,
+    "size_mb": 82.71110153198242,
+    "gpu_images_per_second": 4499.944256843477,
+    "gpu_peak_gb": 0.8452343940734863,
+    "cpu_ms_per_image": 31.598297754923504,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-Ti/16",
+    "model": "vit_tiny_patch16_224",
+    "params": 5532715,
+    "size_mb": 21.105632781982422,
+    "gpu_images_per_second": 11054.807284542869,
+    "gpu_peak_gb": 0.46445131301879883,
+    "cpu_ms_per_image": 10.86275577545166,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ResNet-50",
+    "model": "resnet50",
+    "params": 23596139,
+    "size_mb": 90.01212692260742,
+    "gpu_images_per_second": 3135.4483834833686,
+    "gpu_peak_gb": 1.620023250579834,
+    "cpu_ms_per_image": 31.85288906097412,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-Ti/16, Tiefe 6",
+    "model": "vit_tiny_patch16_224",
+    "blocks": 6,
+    "params": 2863531,
+    "size_mb": 10.923503875732422,
+    "gpu_images_per_second": 19682.002841195503,
+    "gpu_peak_gb": 0.44940900802612305,
+    "cpu_ms_per_image": 5.632058779398601,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-Ti/16, Tiefe 4",
+    "model": "vit_tiny_patch16_224",
+    "blocks": 4,
+    "params": 1973803,
+    "size_mb": 7.529460906982422,
+    "gpu_images_per_second": 27925.99195569259,
+    "gpu_peak_gb": 0.44443559646606445,
+    "cpu_ms_per_image": 3.9174397786458335,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-Ti/16, Tiefe 2",
+    "model": "vit_tiny_patch16_224",
+    "blocks": 2,
+    "params": 1084075,
+    "size_mb": 4.135417938232422,
+    "gpu_images_per_second": 45092.656360895184,
+    "gpu_peak_gb": 0.43946218490600586,
+    "cpu_ms_per_image": 2.1266857782999673,
+    "cpu_threads": 4
+  },
+  {
+    "label": "ViT-Ti/16, Tiefe 1",
+    "model": "vit_tiny_patch16_224",
+    "blocks": 1,
+    "params": 639211,
+    "size_mb": 2.438396453857422,
+    "gpu_images_per_second": 65309.78355610298,
+    "gpu_peak_gb": 0.40078163146972656,
+    "cpu_ms_per_image": 1.2042840321858723,
+    "cpu_threads": 4
+  }
+]

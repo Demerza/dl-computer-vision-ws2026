@@ -1,0 +1,8 @@
+# Gewichte, Protokolle und die Vorhersagen des Teachers werden nicht eingecheckt
+__pycache__/
+*.pt
+*.pth
+*.log
+*.npy
+runs/**/log.txt
+runs/**/predictions_test.csv
